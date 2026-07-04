@@ -1,0 +1,6 @@
+{
+  "name": "Cambridge Checkpoint Assessment & Analytics System",
+  "description": "A professional assessment management and student performance analytics platform for Cambridge Checkpoint teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
